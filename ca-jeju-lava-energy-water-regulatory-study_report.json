@@ -864,5 +864,9 @@
       ],
       "conclusion": "L'évaluation de l'Eau d'Énergie de Lave de Jeju de RIMAN Skincare au Canada révèle une tension fondamentale entre les récits marketing évocateurs et les exigences strictes de transparence réglementaire et de preuve scientifique. Avec un NPS de -36,5 et un scepticisme généralisé envers la distinction entre « ingrédients actifs brevetés » et les listes INCI standard « Sea Water », l'approche actuelle ne parvient pas à trouver un écho auprès du consommateur canadien à l'esprit analytique. Le succès nécessite un changement stratégique passant du storytelling au soutien probatoire. En privilégiant les certifications de laboratoires tiers, les références explicites au CNF de Santé Canada et les résumés détaillés d'essais cliniques, RIMAN peut transformer l'ambiguïté perçue en confiance vérifiée. Les données confirment que les avantages fonctionnels (équilibre minéral) sont acceptés, mais le prix premium et les affirmations d'origine restent non fondés aux yeux du consommateur. Les itérations futures doivent exploiter le cadre « INCI descendant » non comme une limitation, mais comme une toile pour afficher des données scientifiques vérifiables et intègres, convertissant ainsi les détracteurs sceptiques en promoteurs informés."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
